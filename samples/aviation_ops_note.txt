@@ -1,0 +1,13 @@
+INTERNAL USE ONLY — FICTIONAL SAMPLE DATA FOR TESTING
+
+Subject: Please summarize this trip-support handoff note for the night shift.
+
+Hi team,
+Flight FO-402 (Dubai to Riyadh) is scheduled to depart at 18:30 UTC.
+Lead coordinator contact: tariq.mansoor@falconops.example | +971 50 555 0192.
+Backup captain passport number: P9845123 (verify permit copy is on file).
+Fuel vendor settlement account (UAE IBAN): AE070331234567890123456.
+Internal dispatch portal mirror is reachable on 10.24.18.42.
+
+Thanks,
+FalconOps Demo Desk (100% synthetic example)

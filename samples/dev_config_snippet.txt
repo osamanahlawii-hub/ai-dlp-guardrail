@@ -1,0 +1,9 @@
+Can you review why this fictional config loader isn't reading the timeout?
+
+# Fictional demo environment file (non-functional dummy values)
+APP_ENV=staging
+INTERNAL_DB_HOST=192.168.10.25
+API_KEY=demo_placeholder_key_99887766
+AUTH_HEADER="Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJub25lIn0.fakedemo.signature"
+CLIENT_SECRET=example_secret_value_not_real
+REQUEST_TIMEOUT_SECONDS=30

@@ -1,0 +1,11 @@
+# Ignore Python artifacts and generated runtime logs
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+audit_log.json
+report.md
+.DS_Store
